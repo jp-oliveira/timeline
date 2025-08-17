@@ -1,36 +1,25 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Airtable timeline assignment - João Pedro Oliveira
 
-## Getting Started
+- Allow dragging and dropping to change the start and/or end date of an item.
 
-First, run the development server:
+## How to run my code
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+    - Of course it's necessary to have nodeJS installed for running javascript. Also, it's necessary npm for running the commands listed below. I created a NextJS Project, with typescript and tailwind.
+    - run 'npm run dev' on this folder to run the application in dev environment.
+    - run 'npm start' to initialize and connect to a node server with your default browser.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## What I like about my implementation
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+    - What I liked the most about my timeline was the fact that I was able to create a relatively simple algorithm, but one that I don't often use in my daily life. Nevertheless I considered the exercise quite comprehensive and complete, because it requires important concepts like loops, conditionals, state control and drag and drop.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## What I would change if I was going to do it again
 
-## Learn More
+    - Maybe I would use more colors or some styles to make it more aesthetically attractive. And if I had more time and were to use it again, I would create a timeline component.
 
-To learn more about Next.js, take a look at the following resources:
+## How I made my design decisions. For example, if you looked at other timelines for inspiration, please note that
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+    - I must confess I looked at some timelines from some libraries that I use in my routine, like antdesign and shadCN UI. However, they're all vertical timelines with no repetition for horizontal elements. So, I quickly realized that the best approach would be to avoid being so minimalist, as the component requires editing and drag-and-drop. So, I identified a shadCN card as the most elegant and efficient component to use.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## How you would test this if you had more time
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+    - I would change the width and the height of the screen.
